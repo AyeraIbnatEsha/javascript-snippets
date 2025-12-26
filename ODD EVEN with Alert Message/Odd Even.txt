@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>java Script do_while</title>
+</head>
+<script>
+window.alert("Do not Enter")
+confirm("Do you really want to Enter")
+window.open("New Text Document.html")
+
+var i=100;
+do
+{
+document.write(i + " : ");
+ if(i%2==0)
+{ document.write("Even"+"<br>");
+}
+else
+{
+document.write("Odd"+"<br>");
+}
+i--;
+}
+while(i>=1)
+ var j;
+  document.write("The Odd number are = ");
+ for( j=1; j<=100;  j++)
+ { 
+ if(j%2==1) 
+ document.write(j +" ");
+  }
+   document.write("<br>"+"The Even number are = ");
+ for(j=1; j<=100; j++)
+ {
+ if(j%2==0)
+ document.write(j +" ");
+  }
+</script>
+<body>
+</body>
+</html>

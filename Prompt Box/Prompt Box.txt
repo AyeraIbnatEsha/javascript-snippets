@@ -1,0 +1,23 @@
+<html>
+<head>
+<title> Untitled Document </title>
+</head>
+<body>
+
+<script>
+function test()
+{
+var x=confirm();
+if(x)
+{
+return true;
+}
+else
+return false;
+}
+</script>
+<a href="http://www.google.com" onclick="return test()"/>
+<button>Google</button>
+
+</body>
+</html>

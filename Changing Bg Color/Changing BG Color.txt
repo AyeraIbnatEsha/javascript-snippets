@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>This is Background color changing page</title>
+           <script type="text/javascript">
+            function change_bg(color){
+                var page_bg=document.getElementById("page").style;
+                
+                if(color=="Red"){
+                    page_bg.backgroundColor=color;
+                }
+                if(color=="Green"){
+                    page_bg.backgroundColor=color;
+                }
+                if(color=="Blue"){
+                    page_bg.backgroundColor=color;
+                }
+                if(color=="Yellow"){
+                    page_bg.backgroundColor=color;
+                }
+                if(color=="Orange"){
+                    page_bg.backgroundColor=color;
+                }
+            }
+        </script>
+    </head>
+    <body id="page">
+        Change Page Background to: 
+        <input type="button" value="Red" onclick="change_bg('Red')"/>
+        <input type="button" value="Green" onclick="change_bg('Green')"/>
+        <input type="button" value="Blue" onclick="change_bg('Blue')"/>
+        <input type="button" value="Yellow" onclick="change_bg('Yellow')"/>
+        <input type="button" value="Orange" onclick="change_bg('Orange')"/>
+    </body>
+</html>

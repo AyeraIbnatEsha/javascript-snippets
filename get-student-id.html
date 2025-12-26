@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <script type="text/javascript">
+           
+            function get_id(){
+                document.getElementById("std_id").innerHTML="120"+document.getElementById("std_name").value;
+            }
+        </script>
+    </head>
+    <body>
+        <div>
+            Select a student:
+            <select id="std_name">
+                <option value="01">Pronoyl</option>
+                <option value="02">Eva</option>
+                <option value="38">Shimul</option>
+                <option value="47">Sazib</option>
+                <option value="26">Shahjada</option>
+            </select>
+            <input type="button" onClick="get_id()" value="Get ID"/>
+            <br/>
+            Student ID:
+            <span id="std_id"></span>
+        </div>
+    </body>
+</html>
